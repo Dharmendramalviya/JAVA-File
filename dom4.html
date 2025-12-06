@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> OnClick </title>
+</head>
+<body>
+<label for="number">Number 1</label>
+    <input type="number" id="num1" value=""><br><br>
+
+<label for="number">Number 2</label>
+<input type="number" id="num2" value="">
+
+<button onclick="sumNumbers()">Sum</button>
+
+<p id="result"></p>
+
+<script>
+    function sumNumbers() {
+  const num1Input = document.getElementById('num1');
+  const num2Input = document.getElementById('num2');
+  const resultElement = document.getElementById('result');
+
+  
+  const number1 = parseInt(num1Input.value); 
+  const number2 = parseInt(num2Input.value);
+
+  
+  const sum = number1 + number2;
+
+  
+  resultElement.textContent = sum;
+}
+</script>
+    
+</body>
+</html>

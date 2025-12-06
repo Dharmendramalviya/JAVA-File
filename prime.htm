@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num= prompt('enter a positive number')
+
+        if(num<=1){
+            alert(`${num}`)
+        }
+        else if(num == 2 || num==3|| num==5 ||  num==7 ){
+            alert(`${num} is a prime number`)
+        }
+        else if(num % 2 ===0 || num% 3 === 0 || num % 5===0 || num % 7===0){
+            alert(`${num} is not prime number`)
+        }
+        else{
+            alert(`${num} is a prime number `)
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculator</title>
+    <style>
+        div{
+            border: 3px solid black;
+            justify-content: center;
+            align-items: center;
+            margin-left: 540px;
+            margin-top: 300px;
+            padding: 40px 40px;
+            width: 700px;  
+        }
+        button{
+            background-color: aqua;
+            text-transform: uppercase;
+            font-weight: bold;
+            border-radius: 30px;
+            padding: 10px 10px;
+        }
+
+        button:hover{
+            color: darkgoldenrod;
+            background: red;
+        }
+        label{
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    
+
+   <div>
+
+    <h1> This Is My New Calculator Program </h1>
+
+     <label for="num1"><b>Number: 1</b></label>
+    <input type="text" id="num1">
+<br><br>
+    <label for="num2"><b>Number: 2</b></label>
+    <input type="text" id="num2">
+<br><br>
+
+    <button id="btn" onclick="Addnum()"><b>ADD</b></button>
+     <button id="Multiply" onclick="MultifyNumbrs()">Multiply</button><br><br>
+     <button id="minus" onclick="MinNumbrs()">Minus</button>
+     <button id="divi" onclick="DivisNumber()">Division</button><br><br>
+     <button id="clr" onclick="Allclear()" >Clear</button>
+
+
+
+    <input type="text" id="result">
+
+
+    <p id="sum"></p>
+   </div>
+
+    <script>
+          function Addnum() {
+        const inputnum1 = document.getElementById('num1').value;
+        const inputnum2 = document.getElementById('num2').value;
+        
+
+       const number1 = parseInt(inputnum1);
+       const number2 = parseInt(inputnum2);
+    
+        const SumOfNumber = number1 + number2;
+     
+         document.getElementById('result').value = SumOfNumber;
+
+        document.getElementById('sum').innerHTML = '<b>'+'Sum of Two Number:' + '</b>' + SumOfNumber;
+        }
+
+         // multify function 
+        function MultifyNumbrs() {
+        const inputnum1 = document.getElementById('num1').value;
+        const inputnum2 = document.getElementById('num2').value;
+        
+
+       const number1 = parseInt(inputnum1);
+       const number2 = parseInt(inputnum2);
+
+       const SumOfNumber = number1 * number2;
+
+       document.getElementById('result').value = SumOfNumber;
+
+        document.getElementById('sum').innerHTML = '<b>'+'Sum of Two Number:' + '</b>' + SumOfNumber;
+        }
+
+         // minus function 
+        function MinNumbrs() {
+        const inputnum1 = document.getElementById('num1').value;
+        const inputnum2 = document.getElementById('num2').value;
+        
+
+       const number1 = parseInt(inputnum1);
+       const number2 = parseInt(inputnum2);
+
+       const SumOfNumber = number1 - number2;
+
+       document.getElementById('result').value = SumOfNumber;
+
+        document.getElementById('sum').innerHTML = '<b>'+'Sum of Two Number:' + '</b>' + SumOfNumber;
+        }
+
+        
+         // division function 
+        function DivisNumber() {
+        const inputnum1 = document.getElementById('num1').value;
+        const inputnum2 = document.getElementById('num2').value;
+        
+
+       const number1 = parseInt(inputnum1);
+       const number2 = parseInt(inputnum2);
+
+       const SumOfNumber = number1 / number2;
+
+       document.getElementById('result').value = SumOfNumber;
+
+        document.getElementById('sum').innerHTML = '<b>'+'Sum of Two Number:' + '</b>' + SumOfNumber;
+        }
+
+        function Allclear(){
+            document.getElementById('num1').value = '';
+            document.getElementById('num2').value = '';
+            document.getElementById('result').value = '';
+            document.getElementById('sum').value = '';
+
+        }
+
+        
+       
+       
+    </script>
+
+
+    
+</body>
+</html>
